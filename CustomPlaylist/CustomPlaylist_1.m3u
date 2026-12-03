@@ -71,10 +71,17 @@ http://10.99.99.99:8282/NICK/index.m3u8?session=b880c26149a98709c9a0d3c771f516b6
 #EXTVLCOPT:http-header=Origin: http://10.99.99.99
 http://10.99.99.99:8282/HUNGAMA/index.m3u8?session=cf5113e109c330b57a2cb4c75820d0c947134e8b-4b313ffaa64f2c87a0dcaf63-1796313139-1796302339&remote=no_check_ip
 
-#EXTINF:-1 tvg-logo="" ,Nick
+#EXTINF:-1 tvg-logo="" ,POGO 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Firefox/153.0
 #EXTVLCOPT:http-referrer=http://10.99.99.99
 #EXTVLCOPT:http-header=Origin: http://10.99.99.99
+http://10.99.99.99:8282/POGO/index.m3u8?session=99fdb6ad9d186cffbb972d1eaf6c06cbb0c6c8e9-415181f53f15208be56bdd3e-1796313139-1796302339&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7d/Pogo_2004.svg" ,POGO 2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Firefox/153.0
+#EXTVLCOPT:http-referrer=https://pro-torongoplus.vercel.app/
+#EXTVLCOPT:http-header=Origin: https://pro-torongoplus.vercel.app
+https://global.iptv-stock.workers.dev/live-stream/pogo.m3u8
 
 #EXTINF:-1 tvg-logo="" ,Cartoon Network Hindi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Firefox/153.0
@@ -109,11 +116,6 @@ http://103.165.93.31:8095/Fifa-1/video.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Fox_Sports_wordmark_logo.svg/250px-Fox_Sports_wordmark_logo.svg.png",FOX Sports
 http://45.5.118.152:8000/play/a08x/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7d/Pogo_2004.svg" ,POGO
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Firefox/153.0
-#EXTVLCOPT:http-referrer=https://pro-torongoplus.vercel.app/
-#EXTVLCOPT:http-header=Origin: https://pro-torongoplus.vercel.app
-https://global.iptv-stock.workers.dev/live-stream/pogo.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/SONY_YAY_2022_Logo.png/250px-SONY_YAY_2022_Logo.png" ,Sony YAY 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Firefox/153.0
