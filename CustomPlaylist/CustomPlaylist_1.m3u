@@ -65,6 +65,17 @@ https://s3.itcnbd.live/server-9/stream/ZGlzbmV5LWNoYW5uZWw.m3u8
 #EXTVLCOPT:http-header=Origin: http://10.99.99.99
 http://10.99.99.99:8282/NICK/index.m3u8?session=b880c26149a98709c9a0d3c771f516b621a618bf-e3b673442035a0aff823b940-1796313139-1796302339&remote=no_check_ip
 
+#EXTINF:-1 tvg-logo="" ,HUNGAMA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Firefox/153.0
+#EXTVLCOPT:http-referrer=http://10.99.99.99
+#EXTVLCOPT:http-header=Origin: http://10.99.99.99
+http://10.99.99.99:8282/HUNGAMA/index.m3u8?session=cf5113e109c330b57a2cb4c75820d0c947134e8b-4b313ffaa64f2c87a0dcaf63-1796313139-1796302339&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="" ,Nick
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Firefox/153.0
+#EXTVLCOPT:http-referrer=http://10.99.99.99
+#EXTVLCOPT:http-header=Origin: http://10.99.99.99
+
 #EXTINF:-1 tvg-logo="" ,Cartoon Network Hindi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Firefox/153.0
 #EXTVLCOPT:http-referrer=https://pro-torongoplus.vercel.app/
@@ -121,6 +132,12 @@ https://bscl.iptv-stock.workers.dev/hls/sony_yay_d8vp2xm7qc1nw5z.m3u8
 #EXTVLCOPT:http-referrer=https://pro-torongoplus.vercel.app/
 #EXTVLCOPT:http-header=Origin: https://pro-torongoplus.vercel.app
 https://ref.outflanktv.workers.dev/?ref=https://allinonereborn2.online/&url=https://allinonereborn2.online/sony-new/playlists/sony_yay.m3u8
+
+#EXTINF:-1 tvg-logo="" ,Sony YAY 4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Firefox/153.0
+#EXTVLCOPT:http-referrer=http://10.99.99.99
+#EXTVLCOPT:http-header=Origin: http://10.99.99.99
+http://10.99.99.99:8282/SONY.YAY/index.m3u8?session=513e60fa3fb5853c3647e6a3d7cf4e6fdcfbed1a-a76e2075774e1e28f23d6c79-1796313139-1796302339&remote=no_check_ip
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/64/Sony_Aath_Logo.png/250px-Sony_Aath_Logo.png" ,Sony Aath 1
 https://stream.ottplus.bd/live/sony_aath_abr/index.m3u8
