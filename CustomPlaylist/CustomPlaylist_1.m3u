@@ -59,6 +59,12 @@ http://10.99.99.99:8282/DURANTA.TV.HD/index.m3u8?session=68c79579933380153a61ba6
 #EXTVLCOPT:http-header=Origin: https://pro-torongoplus.vercel.app
 https://s3.itcnbd.live/server-9/stream/ZGlzbmV5LWNoYW5uZWw.m3u8
 
+#EXTINF:-1 tvg-logo="" ,Nick
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Firefox/153.0
+#EXTVLCOPT:http-referrer=http://10.99.99.99
+#EXTVLCOPT:http-header=Origin: http://10.99.99.99
+http://10.99.99.99:8282/NICK/index.m3u8?session=b880c26149a98709c9a0d3c771f516b621a618bf-e3b673442035a0aff823b940-1796313139-1796302339&remote=no_check_ip
+
 #EXTINF:-1 tvg-logo="" ,Cartoon Network Hindi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Firefox/153.0
 #EXTVLCOPT:http-referrer=https://pro-torongoplus.vercel.app/
