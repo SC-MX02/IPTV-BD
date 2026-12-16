@@ -5,7 +5,7 @@
   **High-Performance • Auto-Updated • HD Streams**
   
 <br>
-  <img src="./VLC_Screenshot.png" alt="VLC Media Player Screenshot" width="30%" />
+  <img src="./assets/img/VLC_Screenshot.png" alt="VLC Media Player Screenshot" width="30%" />
 </div>
 
 ## 🚀 Stream URL
