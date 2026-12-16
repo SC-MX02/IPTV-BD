@@ -1,1 +1,501 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="",A SPORTS HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/A.SPORTS.HD/index.m3u8?session=c28eed354b0addd695ee68e80a9b00ad55eca886-1b2b517f49dc60084d803763-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",ALJAZEERA HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/ALJAZEERA.HD/index.m3u8?session=bf10ef342ee137a17f472770fb370e6ccbec82ab-2dd727e1a5837349af158b73-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",AND FLIX HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/AND.FLIX.HD/index.m3u8?session=b3d0aad482c4e435e4526a32dbd9a7dd77b41796-e7f9beee1a83fa1be13fabac-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",AND PRIVE HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/AND.PRIVE.HD/index.m3u8?session=66cb985d2b6d1eb5dec50fd96c5a33fdc59c76b3-5ad4c03c036333f12650bc06-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",ANIMAL PLANET HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/ANIMAL.PLANET.HD/index.m3u8?session=f78611eb837f198775132c4714f7611385178481-a4b38f29cd625903bcb9002e-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",ANT PICTURS HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/ANT.PICTURS.HD/index.m3u8?session=a8f97ff24fa6cb2584632595b05aef90109ab5b6-cb790014642f6a938cc45939-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",ATN BANGLA HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/ATN.BANGLA.HD/index.m3u8?session=6cb3457759f3d09b1c786d34d1bd928ab00e0e09-48481eada39e53f84c4e98bb-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",ATN NEWS HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/ATN.NEWS.HD/index.m3u8?session=76e9d510cbd0158cffb534c6718022a78c37c362-5d36bfc91e5a1c98c6205f07-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",AXN HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/AXN.HD/index.m3u8?session=e9987da7dd5f278e0d96a6cc5c612f021eb1b3cc-b4b6314e0ed2858275709749-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",BANGLA TV HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/BANGLA.TV.HD/index.m3u8?session=6a5c3f967370497285cad0ed153065a7b7ff2119-df40b335d93311d8d440e0c3-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",BANGLA VISION HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/BANGLA.VISION.HD/index.m3u8?session=4ce03ed02780fb26521b71f9081ebf69e8590f20-65eec057f7ba511467f5baac-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",BBC Earth HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/BBC.Earth.HD/index.m3u8?session=c64e659b1e157f33bde9add5766c861b81c6b90f-6453e0bb3e895a8c10f25dd7-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",BBC NEWS
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/BBC.NEWS/index.m3u8?session=97ff39f3c5d755a13714d5262e305a0fb4c99854-c67d643cd913c9a68098bc52-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",BIJOY TV HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/BIJOY.TV.HD/index.m3u8?session=0178fa2dbaa5c3396c67a95e40c960674f26fd7b-6462d6f48a9f0744d1eae834-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",BOISAKHI TV HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/BOISAKHI.TV.HD/index.m3u8?session=71f5610b2644703f665ccf510db577ded6a573b8-b9b0de73a234536d42e75d43-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",BTV HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/BTV.HD/index.m3u8?session=5cb3fc0afe7e9a039b1b954c3a8719d57e503c73-7d508d57d99c8512c331f75e-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",CARTON NETWORK HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/CARTON.NETWORK.HD/index.m3u8?session=65e22aaff5f4934bd888bccc949d860be352f64a-9a18b0a31d27f4aeda813611-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",CHANNEL 24 HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/CHANNEL.24.HD/index.m3u8?session=49a99c4c1add248e7342b873cad84925495ad28b-64a72228de0fcfd9fa1b06a7-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",CHANNEL I HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/CHANNEL.I.HD/index.m3u8?session=00942d46fbb2d4c4a051326a55fcc290b70d70cb-7b6e2a6c7209482c5ed646c3-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",COLORS BANGLA CINEMA
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/COLORS.BANGLA.CINEMA/index.m3u8?session=3f0b734ed902c593778dd3b903f0ceb6f654f047-e90f0045ce94bd2214a2bba3-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",COLORS BANGLA HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/COLORS.BANGLA.HD/index.m3u8?session=2934e2a7f2358cf52268f579f1dc3791cbca9fa3-1531f853b3bf5d5138eeeab7-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",COLORS CINEPLEX HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/COLORS.CINEPLEX.HD/index.m3u8?session=a924d03423bb4cefdb6fd3c4c50dede4baf53d0a-46e83d7c7ecc19fa5d529c67-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",COLORS HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/COLORS.HD/index.m3u8?session=6b361fa69c388948429a098dc988b9eec3cb9004-37b7a3e5827b2f9d45371ef5-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",DBC NEWS HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/DBC.NEWS.HD/index.m3u8?session=d9f742a28b5e8c7dc2b9487bccfaf03a6dce9e20-65742c570f9eb06b3fd4facd-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",DEEPTOTV HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/DEEPTOTV.HD/index.m3u8?session=bb85afcdf5626369bb47753e13fe7c81287163b9-e9f055ff60bb98756baf5f55-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",DISCOVERY HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/DISCOVERY.HD/index.m3u8?session=77ca82b54c5e91f72f14eba9b2e1b34c07335fd1-2e7f6c253f233b8f1768f220-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",DURANTA TV HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/DURANTA.TV.HD/index.m3u8?session=818e5baaa1aa707e7ac38464efea99caf7813105-2cca849383497ffd957e3291-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",DW NEWS HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/DW.NEWS.HD/index.m3u8?session=a5f8f83004e870592723e00f7c344ce3cde250c2-1a3c67528d51d9395e2da326-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",EAKHON TV HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/EAKHON.TV.HD/index.m3u8?session=c5f6639ca70ce9a6ef858a95cab0b01d2529af9c-18b96fdaa2bad831c142807e-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",EKATTOR TV HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/EKATTOR.TV.HD/index.m3u8?session=3d48373adffdee4e42718329ac80adee9c060a25-9caadf8f2546aa480bb1ec31-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",ENTER10 BANGLA
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/ENTER10.BANGLA/index.m3u8?session=ed9874933e4ef73a353d3759bc0af52f5b98f676-45220f5541ae546531394ea2-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",ETV BAL BHARAT
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/ETV.BAL.BHARAT/index.m3u8?session=0a210cf877eb6fb41db06da56b8cf7156551c226-d15152d7bf111936dd918859-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",ETV BANGLA HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/ETV.BANGLA.HD/index.m3u8?session=8e0c0ee1e5cf00ff6069b0e364de01eb6fa3844b-5e60175234b0c42ffbf2d74c-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",EUROSPORTS HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/EUROSPORTS.HD/index.m3u8?session=c3757e7b55125d38bc11287a13f0d27ce2db237a-8820a844a79646434d0e4210-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",FAST SPORTS HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/FAST.SPORTS.HD/index.m3u8?session=b6255dfcd14ba8a19e1de0b7fc3ffa39ec9ee17a-502bd9a849706c45869861c5-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",GAZI TV HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/GAZI.TV.HD/index.m3u8?session=655cf353374929188cae82012264bb4510ae4003-b6a95828d54ad93ea445932d-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",GEO NEWS HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/GEO.NEWS.HD/index.m3u8?session=16858ae8497d221d84423e0901db6ec551dc6c66-0a7d66ca40e0b5842b2cff92-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",HISTORY TV 18 HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/HISTORY.TV.18.HD/index.m3u8?session=a531f9e248670087f7ed6278fcd712671c805264-287190641248d074e892ed5a-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",HUM MASALA TV
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/HUM.MASALA.TV/index.m3u8?session=24cdfdf1488d29a735db888aa647f5b3b0cea7fb-21862bfee25fe6642d791564-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",HUNGAMA
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/HUNGAMA/index.m3u8?session=2303e71fcb9d628fe388e944ad12d638356cc6ed-31818f7f8f183e7a9bc8df1d-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",INDEPENDENT TV
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/INDEPENDENT.TV/index.m3u8?session=7658afdf3b47944a3775002e8dcedc59f89e956b-9f4d658e2b99997acd9eb431-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",JALSHA MOVIES HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/JALSHA.MOVIES.HD/index.m3u8?session=e0123faf51b95e7b390f37aa17d9d2030b01f133-29ca2ad29cfb19dde24fa1db-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",Lotus TV HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/Lotus.TV.HD/index.m3u8?session=d1559fa5fd9fd6c845613daf7e29ed6a61ea9770-f476b2f9bcd0223032820d5e-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",LOVE NATURE HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/LOVE.NATURE.HD/index.m3u8?session=ddf651d943b96bdf39ccec59fd31bc22551fe77c-bb9de783e04a53d20219d443-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",MADANI TV HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/MADANI.TV.HD/index.m3u8?session=1fa7597db77d582a78ba146c36e673f469907857-7756a7975855b90ce061a5cd-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",MASRANGA TV HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/MASRANGA.TV.HD/index.m3u8?session=b7ef6a1e90f76192d6a2695ba85cf60cca799b4f-2354b569cff007912093c99d-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",MN PLUS HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/MN.PLUS.HD/index.m3u8?session=1161dc700a35b787624a714a28e0ec7711a362df-a70dd4d7519c70d32b359933-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",MNX HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/MNX.HD/index.m3u8?session=9b2bd9936a5ff276d1309ee3aef653e013af80fd-49aa7a41a293021fcb53f5a3-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",MOVIES NOW HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/MOVIES.NOW.HD/index.m3u8?session=bf576787ceacb4af6cfe4619eb619843cd7fad60-395d6d8a63876e1cef81b865-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",NAGORIK TV HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/NAGORIK.TV.HD/index.m3u8?session=6ca05b091eee5e3b6946afc578ec613e07df9b11-bc22acb1927ec17b909a2a04-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",NATGEO HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/NATGEO.HD/index.m3u8?session=3dd838391e25fce0d9277d0ca1ac5c733b1004d4-7499f86d3406fee4d71c77ca-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",NATGEO WILD HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/NATGEO.WILD.HD/index.m3u8?session=cc78fcfc29ee9dab9eceae5c36a82f5ef89e6014-592b5edc3269ff122657a98e-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",NICK
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/NICK/index.m3u8?session=55e8b36d5c77128806682c54401b9e1467733fa4-e141e83e5f65f906ddbcddc8-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",NICK JR
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/NICK.JR/index.m3u8?session=84cc993e3ab417e7a8220f24573c2697345a6217-169754613b67b859d38f2854-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",NTV HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/NTV.HD/index.m3u8?session=3cf4884c750904224f8ff12e6ad100e76bd317a6-0e5383fc1c33ee20481031a5-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",PEACE TV BANGLA HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/PEACE.TV.BANGLA.HD/index.m3u8?session=0e666bbfc48e8b2e99de21f1817f9becfb1987f1-5eb83d5faddddf178d0aeb20-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",POGO
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/POGO/index.m3u8?session=a0ec93bc6248bb1c9671d7dc602954db2c843adb-34ff6e30d6a815bb06f22045-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",PTV-SPORTS-HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/PTV-SPORTS-HD/index.m3u8?session=91d286b70bcd4b0727cd5967a92d35f7e75a6a2f-f3c12c91d7ce86da983d90b0-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",ROMEDY NOW
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/ROMEDY.NOW/index.m3u8?session=2e9a6fe6aed20eeb1bec0b18398c7f4629dbd580-79aadb9d11ef95c82ac1f566-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",SOMOY TV HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/SOMOY.TV.HD/index.m3u8?session=c435eeec58eebabfa696c17e41243dc66a9e0922-4fdfba798c91b0ba201faee6-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",SONIC
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/SONIC/index.m3u8?session=ae41504f694b8e937faebd0f26e0deb7e0d6f1ba-9d32867634309aab7a6e38c4-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",SONY AAT
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/SONY.AAT/index.m3u8?session=5eec715378c6529cf2c85b1bd90282a745eefe9a-77bfa49bf200efe6a30a8196-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",SONY BBC EARTH HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/SONY.BBC.EARTH.HD/index.m3u8?session=8972c340652ac07a93b61e654ee5a5f4f46a529a-11e148931f02680067b080bb-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",SONY ENT HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/SONY.ENT.HD/index.m3u8?session=007f3186d98d9977bdf05f3abd395bf866ea01d8-1fad2a1f6c26776256dd1929-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",SONY MAX HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/SONY.MAX.HD/index.m3u8?session=9299d2febd01a8afb8cd9fccfc072e6fcb40576e-b283d2135566b5b7615d9de8-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",SONY PIX HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/SONY.PIX.HD/index.m3u8?session=b9fa080e08a8d723a1f1a841b01c9b526eeeab8c-796dfd8d770cbce403e62576-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",SONY SPORTS 1HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/SONY.SPORTS.1HD/index.m3u8?session=a163bfc74fa34c4212e7bda09696a38d64fbc4b2-e08b99bf6f00121344526e25-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",SONY SPORTS 3
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/SONY.SPORTS.3/index.m3u8?session=3e4296e6e8a64afec14d459d0cd2cd8ec70bca74-1495c070fa14b0ff9294ce0f-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",SONY SPORTS 4
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/SONY.SPORTS.4/index.m3u8?session=1971ae904890c51be0f848368c3673acc38d3b69-18ca1bbd15b01de2739a97a3-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",SONY SPORTS2 HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/SONY.SPORTS2.HD/index.m3u8?session=208539691a628955657d006af7a32044bc567045-fd73296b2fffc9a4d5b880a4-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",SONY YAY
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/SONY.YAY/index.m3u8?session=dafb34a66d09ff2622a4d58c9d71bb1db02fb626-820420ad58cefdee9a0caadf-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",SONY-SPORTS 5HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/SONY-SPORTS.5HD/index.m3u8?session=267fcf2c72406356811fae55cd80dd2bbfa9fc56-42ce62178381cd54295b08ec-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",STAR BHARAT HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/STAR.BHARAT.HD/index.m3u8?session=141f80761dff1665b45972b29cd56e2d0dad11d1-251781ff49bd33a74527636a-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",STAR GOLD 2HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/STAR.GOLD.2HD/index.m3u8?session=e824481a7930e4b0666143364cfb7caa3fc5f566-a84a4c85634c450d8b00df1b-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",STAR GOLD HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/STAR.GOLD.HD/index.m3u8?session=764868a3d2c8bac0024dd619abada0c313422f27-f82767daf6cbb3ec5140c6ac-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",STAR GOLD SEL HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/STAR.GOLD.SEL.HD/index.m3u8?session=de4cc7a9903302419c35255a703d963adad85259-a0fc3a9f2ede72f7061481c2-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",STAR JALSHA HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/STAR.JALSHA.HD/index.m3u8?session=763e613467d4c6ae49e9f603f2c3ee5ea0e23248-0e925eefbe39ef5fd9f52e0b-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",STAR MOVIES HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/STAR.MOVIES.HD/index.m3u8?session=fbfc683c741d2f78082a321dce016327be4acf54-853cd64070cc5c8cf6fd2b9b-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",STAR MOVIES SEL HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/STAR.MOVIES.SEL.HD/index.m3u8?session=5a3e2a7c767e256fb4e84a38882e619db41ac417-8c45fde4a558dab41edb17c3-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",STAR PLUS HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/STAR.PLUS.HD/index.m3u8?session=fef32258b10da4a7215908dadd717a37f8525a00-af2b7938a2612f84fa448821-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",STAR SPORTS SEL 2 HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/STAR.SPORTS.SEL.2.HD/index.m3u8?session=fab7fcde2cf1cf24c1a3bef1057efa449f84cc8f-ac82d7b41ac711a98d25af5e-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",STAR SPORTS-SEL1 HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/STAR.SPORTS-SEL1.HD/index.m3u8?session=73837886c4c3a2b633f664f3adf3162a22f86f82-b6cf2efc6034e5ede0019b3d-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",STAR SPORTS1 HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/STAR.SPORTS1.HD/index.m3u8?session=593167019c6fd6ba540dbc1daaa42c9fb8b1818b-9413b2d990def4f6a3d85818-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",STAR SPORTS2 HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/STAR.SPORTS2.HD/index.m3u8?session=9c956c2f04b05b21b0deeb5657312d59339a5375-2f713a616edb7d06b71257b8-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",STAR-SPORTS 3
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/STAR-SPORTS.3/index.m3u8?session=b4ebcf9e7f5068475aaa2c4598cd49838d1b1fc7-88971adcf6afdd7050b832a2-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",SUN BANGLA HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/SUN.BANGLA.HD/index.m3u8?session=4b7d272c885c4892c0f9a34ba8cf53ee3a572830-d602a59cf6439439afd53632-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",SUPER HUNGAMA
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/SUPER.HUNGAMA/index.m3u8?session=2f345493b5a9b6b6ce01182cec3036be1f6fc2be-a9e7c7fdcd61d344031d40b5-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",T-SPORTS-HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/T-SPORTS-HD/index.m3u8?session=3e5ed7f0f6dc80d1c55db8cae66e07f9aa5baf04-671b5d6edd26b111e4a83d7e-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",TLC HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/TLC.HD/index.m3u8?session=d4cbe1c188252eca69f9a590cbd1fc912376d237-23c3eeaeaec8caf0d2b3fd50-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",TRAVELXP HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/TRAVELXP.HD/index.m3u8?session=81dffc57809e115defbbfb2821fe151c1b776a71-0fafdb1f0a9af14c4369315e-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",Unknown
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://cdn.jsdelivr.net/npm/hls.js@1.4.12/dist/hls.min.js
+
+#EXTINF:-1 tvg-logo="",Unknown
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/JAMUNA.TV/index.m3u8?session=618822722fc9d48c72623cb740ff69ca5b038e7c-b7db39767e4bbd0ddaf6ecb4-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",XPLOR HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/XPLOR.HD/index.m3u8?session=153b0e2bcd21c9d2fb8105b73eafd8c72ab74ad5-0c73c3d6af5c88c112402422-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",ZEE BANGLA CINEMA
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/ZEE.BANGLA.CINEMA/index.m3u8?session=298eab07b6ddf04e5fdbb072cdc940ef169886e4-a8e5ce61e1c45dc315d80f07-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",ZEE BANGLA HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/ZEE.BANGLA.HD/index.m3u8?session=eb7bdeb652f526aeb355661ee6ec1ca3a7207aaf-56682e4392e10732ecf679b1-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",ZEE CAFE HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/ZEE.CAFE.HD/index.m3u8?session=e8b1533656123cc378a9384a0216fa348346df02-6d436047aa1b9d5d2a533eec-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",ZEE CINEMA HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/ZEE.CINEMA.HD/index.m3u8?session=b7f4bea2a001e53bce659c727ed317614e92aa4f-cbe7e26da7b942724efcf2b2-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",ZEE TV HD
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/ZEE.TV.HD/index.m3u8?session=e2270ecfa30ad11731facf7b386780900bd3d54a-b3972313b419114ac44e91db-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",ZING MUSIC
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/ZING.MUSIC/index.m3u8?session=d82ee1867a804d81cfe6e80c024a6ff42ff20ccd-d68c3fef01a53d8ffbb73f90-1797402816-1797392016&remote=no_check_ip
+
+#EXTINF:-1 tvg-logo="",ZOOM MUSIC
+#EXTVLCOPT:http-referrer=http://10.99.99.99/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://10.99.99.99:8282/ZOOM.MUSIC/index.m3u8?session=78b9eeac60396c517c4afc3c4f1e01c7ab28ca00-e05c0f1fa3b460ad6525875a-1797402816-1797392016&remote=no_check_ip
 
