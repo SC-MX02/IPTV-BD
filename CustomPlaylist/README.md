@@ -13,7 +13,7 @@
 👉 Copy and paste the URL below directly into $\color{#E85E00}{\textbf{VLC Media Player}}$ :
 
 ```url
-https://raw.githubusercontent.com/SC-MX02/IPTV-BD/refs/heads/main/CustomPlaylist/CustomPlaylist_1.m3u
+https://raw.githubusercontent.com/SC-MX02/IPTV-BD/refs/heads/main/CustomPlaylist/vlc_main_all.m3u
 ```
 
 ## Disclaimer 
