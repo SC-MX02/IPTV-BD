@@ -1,9 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="",0
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://iptvworld.free.nf/test.m3u
-
 #EXTINF:-1 tvg-logo="",A SPORTS HD
 #EXTVLCOPT:http-referrer=http://10.99.99.99/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -394,11 +389,6 @@ http://10.99.99.99:8282/DW.NEWS.HD/index.m3u8?session=d50c25ab63d184bb2e69898100
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://mumt04.tangotv.in/m18aqlK4E24/index.m3u8
 
-#EXTINF:-1 tvg-logo="",EAKHON TV HD
-#EXTVLCOPT:http-referrer=http://10.99.99.99/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-http://10.99.99.99:8282/EAKHON.TV.HD/index.m3u8?session=e54a188bcdc912965be66a899897d7265dc8cf58-f455d89a8d4add901988157f-1797575101-1797564301&remote=no_check_ip
-
 #EXTINF:-1 tvg-logo="",EKATTOR TV HD
 #EXTVLCOPT:http-referrer=http://10.99.99.99/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -443,11 +433,6 @@ http://10.99.99.99:8282/ETV.BANGLA.HD/index.m3u8?session=9ec79977e3ef85fb876f947
 #EXTVLCOPT:http-referrer=http://10.99.99.99/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://10.99.99.99:8282/EUROSPORTS.HD/index.m3u8?session=82a707784697476cb1a004281a9b0f65a036f97a-d8023724c45535eb3f979a92-1797575101-1797564301&remote=no_check_ip
-
-#EXTINF:-1 tvg-logo="",FAST SPORTS HD
-#EXTVLCOPT:http-referrer=http://10.99.99.99/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-http://10.99.99.99:8282/FAST.SPORTS.HD/index.m3u8?session=7fa4b2104b248be3fdbdeaf76b2ae64557ea14ed-cf35af4ca8bec35eba9a5a6a-1797575101-1797564301&remote=no_check_ip
 
 #EXTINF:-1 tvg-logo="",FIFA+
 #EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
@@ -563,11 +548,6 @@ https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist/1
 #EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="",Islam Channel Bangla
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://proxyz.livetvbd.workers.dev/?url=https://dtfe3weh30eb8.cloudfront.net/out/v1/islamchannel/islamtv-bangla/hls-ts/index_576.m3u8
 
 #EXTINF:-1 tvg-logo="",Islamic TV
 #EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
@@ -749,11 +729,6 @@ https://global.iptv-channels.workers.dev/live/ch4.m3u8?token=@torongoplus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://iptv.dth-oparator.workers.dev/live/mtvindia.m3u8
 
-#EXTINF:-1 tvg-logo="",NAGORIK TV HD
-#EXTVLCOPT:http-referrer=http://10.99.99.99/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-http://10.99.99.99:8282/NAGORIK.TV.HD/index.m3u8?session=822eb26d4819026dce740aed8bede1aff3ff71be-266c1c15eaa2268be326c8e0-1797575101-1797564301&remote=no_check_ip
-
 #EXTINF:-1 tvg-logo="",NARUTO
 #EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -808,11 +783,6 @@ https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxI
 #EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8
-
-#EXTINF:-1 tvg-logo="",PEACE TV BANGLA HD
-#EXTVLCOPT:http-referrer=http://10.99.99.99/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-http://10.99.99.99:8282/PEACE.TV.BANGLA.HD/index.m3u8?session=4b34b552004866531c697e7710d032104eaab061-c0aa1a3fe026a917f7f6fad5-1797575101-1797564301&remote=no_check_ip
 
 #EXTINF:-1 tvg-logo="",Peace TV Urdu
 #EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
