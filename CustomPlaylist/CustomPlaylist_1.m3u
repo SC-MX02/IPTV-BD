@@ -1,4 +1,9 @@
 #EXTM3U
+#EXTINF:-1 tvg-logo="",0
+#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://iptvworld.free.nf/test.m3u
+
 #EXTINF:-1 tvg-logo="",Al-Quran TV
 #EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -738,11 +743,6 @@ https://global.iptvstore.workers.dev/ten-sports/720p.m3u8
 #EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://global.iptvstore.workers.dev/ten-sports/audio.m3u8
-
-#EXTINF:-1 tvg-logo="",TEST
-#EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://wiselp.test.m3u8
 
 #EXTINF:-1 tvg-logo="",The Movie Club IN
 #EXTVLCOPT:http-referrer=https://torongoplus.vercel.app/
